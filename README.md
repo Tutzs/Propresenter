@@ -1,8 +1,6 @@
 # Guia ProPresenter
 
-Documentação em português para a equipe de mídia da igreja (principalmente os adolescentes) aprender a usar o **ProPresenter 22**: configurar o telão, adicionar músicas, colocar versículos da Bíblia, montar a playlist e apresentar durante o culto.
-
-📖 **Acesse o guia:** https://tutzs.github.io/Propresenter/
+Documentação em português para a equipe de mídia da igreja (principalmente os adolescentes) aprender a usar o **ProPresenter**: configurar o telão, adicionar músicas, colocar versículos da Bíblia, montar a playlist e apresentar durante o culto.
 
 ## Como funciona
 
