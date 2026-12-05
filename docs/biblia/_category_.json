@@ -1,0 +1,8 @@
+{
+  "label": "Bíblia",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Como colocar versículos no telão."
+  }
+}

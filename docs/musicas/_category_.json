@@ -1,0 +1,8 @@
+{
+  "label": "Músicas",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Como adicionar a letra de uma música e deixar ela organizada."
+  }
+}
