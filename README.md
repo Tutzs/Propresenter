@@ -1,43 +1,18 @@
-# Website
+# Guia ProPresenter
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Documentação em português para a equipe de mídia da igreja (principalmente os adolescentes) aprender a usar o **ProPresenter 22**: configurar o telão, adicionar músicas, colocar versículos da Bíblia, montar a playlist e apresentar durante o culto.
 
-## Installation
+📖 **Acesse o guia:** https://tutzs.github.io/Propresenter/
+
+## Como funciona
+
+O site é feito com [Docusaurus](https://docusaurus.io/). As páginas ficam na pasta [`docs/`](docs/), escritas em Markdown. A cada push na branch `main`, o GitHub Actions monta o site e publica no GitHub Pages automaticamente.
+
+## Rodando no computador
 
 ```bash
 npm install
-```
-
-**Note**: feel free to use the package manager of your choice.
-
-## Local Development
-
-```bash
 npm run start
 ```
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-npm run build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+O site abre no navegador e atualiza sozinho enquanto você edita os arquivos.
